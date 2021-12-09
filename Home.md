@@ -1,6 +1,13 @@
 # Installation
 
-Todo
+Download zip from https://github.com/PieterVdc/Openlock-Template-maker
+
+Installing an Addon in Blender
+
+    [File]->[User Preferences]
+    Select [Add ons'] Tab.
+    Click [Install Addon from File..].
+
 
 
 # Openlock Licence

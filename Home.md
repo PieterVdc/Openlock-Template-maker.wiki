@@ -1,6 +1,9 @@
+note this 
+
+
 # Installation
 
-Download zip from https://github.com/PieterVdc/Openlock-Template-maker
+Download zip from https://github.com/PieterVdc/Openlock-Template-maker Code button then download zip
 
 Installing an Addon in Blender
 
